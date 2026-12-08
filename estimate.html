@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Request an Estimate | Austin's Tech Repair Group | Austin's Tech Repair Group</title>
+<meta name="description" content="Request an estimate. Estimates are always free. One question at a time — you see the price first, then you decide.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+<div class="preview-banner">Preview &mdash; not the live site. Nothing you enter here is sent anywhere. <a href="https://austinstechrepairgroup.com">Back to the live site</a></div>
+<header class="site-nav"><div class="nav-inner glass">
+<a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Austin's Tech Repair Group logo" width="44" height="44"><span>Austin&rsquo;s Tech<br>Repair Group</span></a>
+<nav class="nav-links" aria-label="Main"><a href="services.html">Services</a><a href="pricing.html">Pricing</a><a href="atr-one.html">ATR One</a><a href="help.html">Help</a><a href="about.html">About</a><a href="business.html">Business</a></nav>
+<div class="nav-actions"><a class="btn btn-primary btn-sm" href="estimate.html">Request an estimate</a><a class="phone-link" href="tel:+19372806243">(937) 280-6243</a></div>
+</div></header>
+<main class="wrap">
+
+<section class="section" id="estimate-wizard">
+  <div class="section-head">
+    <span class="eyebrow">Service Estimate</span>
+    <h1>Request an estimate</h1>
+    <p class="lede">Estimates are always free. One question at a time &mdash; you see the price first, then you decide.</p>
+  </div>
+
+  <form id="wizard-form" novalidate>
+  <div class="wizard">
+    <div>
+      <p class="small" id="wizard-step-label">Step 1 of 4</p>
+      <div class="progress" aria-hidden="true"><div class="progress-fill" id="wizard-progress-fill"></div></div>
+
+      <div class="step-panel is-active" data-step-panel="0">
+        <div class="card glass">
+          <span class="eyebrow">The devices we service</span>
+          <h2>What type of device?</h2>
+          <div class="choice-grid">
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Phone" aria-pressed="false">Phone<small>Screens, batteries, ports, cameras</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Tablet" aria-pressed="false">Tablet<small>Displays, ports, touch, batteries</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Computer" aria-pressed="false">Computer<small>Laptops and desktops</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Game Console" aria-pressed="false">Game Console<small>HDMI, fans, drives, cleaning</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Smart Watch" aria-pressed="false">Smart Watch<small>Screens and batteries</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Printers &amp; Peripherals" aria-pressed="false">Printers &amp; Peripherals<small>Printers, setup, and gear</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Networking" aria-pressed="false">Networking<small>Routers, Wi-Fi, and cabling</small></button>
+            <button class="choice" type="button" data-pick-group="device" data-pick-value="Business / Other" aria-pressed="false">Business / Other<small>Something else &mdash; tell us below</small></button>
+          </div>
+          <p id="wz-device-note" class="small" hidden style="color:#8a1c1c; margin-top:10px;">Pick a device type to go on.</p>
+          <div class="cta-row"><button class="btn btn-primary" type="button" data-wizard-next="1">Continue &rarr;</button></div>
+        </div>
+      </div>
+
+      <div class="step-panel" data-step-panel="1">
+        <div class="card glass">
+          <span class="eyebrow">Step 2 of 4</span>
+          <h2>Make, model &amp; repair</h2>
+          <div class="field">
+            <label for="wz-brand">Make</label>
+            <select id="wz-brand">
+              <option value="">Choose your make&hellip;</option>
+              <option>Apple</option><option>Samsung</option><option>Google</option><option>Motorola</option>
+              <option>LG</option><option>OnePlus</option><option>ASUS</option><option>Sony</option>
+              <option>Microsoft</option><option>Nintendo</option><option>Valve</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="wz-model">Model</label>
+            <input id="wz-model" type="text" autocomplete="off" placeholder="e.g. iPhone 13, Galaxy S22, PS5">
+          </div>
+          <div class="field">
+            <label for="wz-issue">What&rsquo;s wrong?</label>
+            <textarea id="wz-issue" rows="4" placeholder="Tell us what it does &mdash; or doesn&rsquo;t do &mdash; in your own words."></textarea>
+          </div>
+          <div class="field">
+            <span class="small" style="font-weight:700;">What kind of help?</span>
+            <div class="choice-grid" style="margin-top:8px;">
+              <button class="choice" type="button" data-pick-group="kind" data-pick-value="repair" aria-pressed="true">Repair estimate<small>A fix, quoted before any work</small></button>
+              <button class="choice" type="button" data-pick-group="kind" data-pick-value="oneonone" aria-pressed="false">One-on-one help<small>Setup and teaching, by the hour</small></button>
+            </div>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-outline" type="button" data-wizard-back="0">&larr; Back</button>
+            <button class="btn btn-primary" type="button" data-wizard-next="2">Continue &rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-panel" data-step-panel="2">
+        <div class="card glass">
+          <span class="eyebrow">Step 3 of 4</span>
+          <h2>Your estimate</h2>
+          <p>Estimates are always free. Final pricing is confirmed once we&rsquo;ve inspected the device.</p>
+          <p><span class="segmented" role="group" aria-label="Audience">
+            <button type="button" data-pick-group="audience" data-pick-value="guest" aria-pressed="true">Guest</button>
+            <button type="button" data-pick-group="audience" data-pick-value="business" aria-pressed="false">Business</button>
+          </span></p>
+          <div class="fee-row"><div><h3>Estimate</h3><p>Free, always.</p></div><span class="amount">$0</span></div>
+          <div class="fee-row"><div><h3>Visit fee</h3><p>Non-refundable. Covers the trip to you. Due when you book.</p></div><span class="amount" id="wz-visit-amount">$14.99</span></div>
+          <div class="fee-row"><div><h3>Tech bench fee</h3><p>Only if a full bench diagnosis is needed. You are told first.</p></div><span class="amount" id="wz-bench-amount">$34.99</span></div>
+          <p class="small" style="margin-top:12px;">ATR One Plus (paid) members pay no visit fee or tech bench fee for devices covered under their plan. The visit fee is non-refundable and is not credited toward repair.</p>
+          <div class="cta-row">
+            <button class="btn btn-outline" type="button" data-wizard-back="1">&larr; Back</button>
+            <button class="btn btn-primary" type="button" data-wizard-next="3">Continue &rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-panel" data-step-panel="3">
+        <div class="card glass">
+          <span class="eyebrow">Step 4 of 4</span>
+          <h2>Where do we come to?</h2>
+          <div class="field"><label for="wz-name">Your name</label><input id="wz-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="wz-phone">Phone</label><input id="wz-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="wz-email">Email</label><input id="wz-email" type="email" autocomplete="email"></div>
+          <div class="field"><label for="wz-address">Service address</label><input id="wz-address" type="text" autocomplete="street-address" placeholder="Where the device is"></div>
+          <p class="small">I authorize Austin&rsquo;s Tech Repair Group to contact me via the information provided.</p>
+          <p class="small">The visit fee is $14.99 &mdash; and the tech bench fee is $34.99 if your device needs a full diagnosis &mdash; covers the trip to you, is due at scheduling, and is non-refundable.</p>
+          <div class="cta-row">
+            <button class="btn btn-outline" type="button" data-wizard-back="2">&larr; Back</button>
+            <button class="btn btn-primary" type="submit">Send my estimate request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card glass summary" aria-label="Your estimate summary">
+      <h3>Your estimate</h3>
+      <dl>
+        <div class="sum-row"><dt>Device</dt><dd id="sum-device">Not picked yet</dd></div>
+        <div class="sum-row"><dt>Service</dt><dd id="sum-service">Repair estimate</dd></div>
+        <div class="sum-row"><dt>Estimate</dt><dd>Free</dd></div>
+        <div class="sum-row"><dt>Visit fee</dt><dd id="sum-visit">$14.99</dd></div>
+        <div class="sum-row"><dt>Tech bench fee</dt><dd id="sum-bench">$34.99 only if a bench diagnosis is needed</dd></div>
+        <div class="sum-row"><dt>Due today</dt><dd id="sum-due">Nothing yet &mdash; you decide after the estimate</dd></div>
+      </dl>
+      <div class="demo-note">Preview demo: this form sends nothing anywhere and saves nothing. On the live site, this request reaches Austin&rsquo;s Tech Repair Group.</div>
+    </aside>
+  </div>
+  </form>
+
+  <div class="card" id="wizard-done" hidden style="margin-top:16px;">
+    <h2>Preview only &mdash; nothing was sent.</h2>
+    <p>This is a look-and-click preview. Your answers stayed in this page and were not sent, saved, or stored anywhere. On the live site, Austin receives the request and replies with your written estimate.</p>
+    <div class="cta-row"><button class="btn btn-outline" type="button" id="wizard-again">Start over</button><a class="btn btn-primary" href="https://austinstechrepairgroup.com">Back to the live site</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-inner wrap">
+<div class="footer-grid">
+<div>
+<p><strong>Austin&rsquo;s Tech Repair Group</strong></p>
+<p>Mobile electronics repair across Xenia, Dayton, Beavercreek &amp; the Miami Valley. We come to you.</p>
+<p><a href="tel:+19372806243">937-280-6243</a><br><a href="mailto:service@austinstechrepairgroup.com">service@austinstechrepairgroup.com</a></p>
+<p>Mon&ndash;Fri 5:30 AM&ndash;10:00 PM<br>Sat 8:30 AM&ndash;9:00 PM<br>Sun 9:00 AM&ndash;5:00 PM</p>
+</div>
+<div><h4>Resources</h4><ul>
+<li><a href="services.html#repair-or-replace">Repair or Replace</a></li>
+<li><a href="help.html">Help Guides</a></li>
+<li><a href="services.html#accessories">Store</a></li>
+<li><a href="help.html#questions">Questions &amp; Answers</a></li>
+<li><a href="pricing.html#billing">Billing &amp; payments</a></li>
+</ul></div>
+<div><h4>Guest</h4><ul>
+<li><a href="services.html">Guest Services</a></li>
+<li><a href="services.html#classes">One-on-One Guest Classes</a></li>
+<li><a href="atr-one.html">ATR One Guest Membership</a></li>
+<li><a href="services.html">Devices and Services</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+</ul></div>
+<div><h4>Businesses</h4><ul>
+<li><a href="business.html">Business Services</a></li>
+<li><a href="business.html#classes">One-on-One Business Classes</a></li>
+<li><a href="atr-one.html#business-tiers">ATR One Business Membership</a></li>
+<li><a href="business.html">Devices and Services</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+</ul></div>
+<div><h4>Company &amp; Legal</h4><ul>
+<li><a href="about.html">About Us</a></li>
+<li><a href="about.html#values">ATRG Values</a></li>
+<li><a href="about.html#contact">Contact</a></li>
+<li><a href="index.html#reviews">Leave Us a Review</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+<li><a href="warranty.html">Warranty Terms</a></li>
+</ul></div>
+</div>
+<div class="footer-notes">
+<p><strong>We support the right to repair.</strong> Your device &mdash; your choice of who fixes it.</p>
+<p><strong>Find us online:</strong> <a href="https://yelp.to/5bG7BILs72" rel="noopener">Yelp</a> &middot; <a href="https://g.page/r/CXOVZgZhFgcoEBM/review" rel="noopener">Google</a> &middot; <a href="https://www.facebook.com/61591737444849" rel="noopener">Facebook</a> &middot; <a href="https://www.tiktok.com/@austins.tech.repai" rel="noopener">TikTok</a></p>
+<p><strong>We accept:</strong> Cash, Visa, Mastercard, American Express, Discover, Apple Pay, Google Pay, Samsung Pay, PayPal, Venmo, Cash App, and Square.</p>
+<ol>
+<li><strong>Disclaimer:</strong> Austin&rsquo;s Tech Repair Group is an independent repair provider operating as a sole proprietorship in Ohio. We are not an authorized service provider for any manufacturer, and we are not affiliated with, sponsored by, endorsed by, or an authorized representative of Apple, Samsung, Google, Microsoft, Sony, Nintendo, Motorola, or any other company or brand named on this site, unless a page on this site explicitly says otherwise. All trademarks, service marks, logos, and brand names are the property of their respective owners, and all rights in them are reserved by those owners. Every brand and product name used on this site is used for identification and informational purposes only &mdash; to name the devices we repair, the platforms we appear on, and the payment services we accept &mdash; never to suggest any relationship with the brand&rsquo;s owner. Those names include the device brands Apple, Samsung, Google, Motorola, LG, OnePlus, ASUS, Sony, Nothing, TCL, ZTE, Xiaomi, HONOR, Nokia, HMD, Microsoft, Nintendo, Valve, Garmin, Fitbit, Amazfit, Fossil, Skagen, and Mobvoi, and their product lines, among them iPhone, iPad, Mac, Apple Watch, Galaxy, Pixel, Chromebook, Moto, Zenfone, ROG Phone, Xperia, PlayStation, Xbox, Surface, Windows, Nintendo Switch, Steam, Steam Deck, and Wear OS; the platforms and services Google, Yelp, Facebook, TikTok, Cloudflare, and Calendly, and the delivery carriers FedEx, UPS, and USPS; and the payment brands Visa, Mastercard, American Express, Discover, Apple Pay, Google Pay, Samsung Pay, PayPal, Venmo, Cash App, and Square. Apple, the Apple logo, Apple Pay, Apple Watch, Face ID, iPad, iPhone, and Touch ID are trademarks of Apple Inc., registered in the U.S. and other countries and regions. Samsung, Galaxy, and Samsung Pay are trademarks of Samsung Electronics Co., Ltd. Google, Pixel, Google Pay, Android, Chromebook, and Wear OS are trademarks of Google LLC. Microsoft, Windows, Surface, and Xbox are trademarks of the Microsoft group of companies. PlayStation is a trademark of Sony Interactive Entertainment Inc. Nintendo is a trademark of Nintendo Co., Ltd. Motorola is a trademark of Motorola Trademark Holdings, LLC. Visa is a trademark of Visa Inc. Mastercard is a trademark of Mastercard International Incorporated. American Express is a trademark of American Express Company. Discover is a trademark of Discover Financial Services. PayPal and Venmo are trademarks of PayPal, Inc. Cash App and Square are trademarks of Block, Inc. Cloudflare is a trademark of Cloudflare, Inc. All other trademarks, service marks, and brand names used on this site are the property of their respective owners. Using a brand name on this site grants Austin&rsquo;s Tech Repair Group no license or right in that brand, and a brand&rsquo;s appearance here does not mean its owner endorses, sponsors, or is affiliated with Austin&rsquo;s Tech Repair Group. Austin&rsquo;s Tech Repair Group is not an insurance company. We do not provide quotes for insurance claims, and we do not file, approve, or get involved with insurance claims &mdash; all repairs are paid directly by the guest. Estimates shown on this site are approximate and confirmed after inspection. 1-year warranty covers parts and labor for the serviced issue &mdash; to request warranty service, use our <a href="warranty.html">warranty request form</a>; see Terms of Service for full details.</li>
+<li>ATR One is a membership service independently owned and provided by Austin&rsquo;s Tech Repair Group. ATR One is offered as a courtesy to our guests. It is a membership only &mdash; it is not insurance, and it is not an extended warranty.</li>
+<li>Estimates are always free. The visit covers the trip to you &mdash; $14.99 for guests, $34.99 for business. The tech bench fee is $34.99 for guests, $64.99 for business. ATR One members pay no visit fee or tech bench fee on covered devices.</li>
+<li>Card refunds can take up to seven business days to appear.</li>
+</ol>
+</div>
+<div class="footer-bottom">
+<span>&copy; 2010&ndash;2026 Austin&rsquo;s Tech Repair Group. All rights reserved.</span>
+<span>Proudly American owned and operated in the United States. No outsourcing.</span>
+<span>Protected by <a href="https://www.cloudflare.com" rel="noopener">Cloudflare</a></span>
+</div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
